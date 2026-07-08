@@ -1,0 +1,32 @@
+.cell {
+  text-align: center;
+  padding: 8px 12px;
+}
+
+.value {
+  font-family: var(--font-anton), sans-serif;
+  font-size: clamp(44px, 13vw, 96px);
+  line-height: 1;
+  color: var(--cream);
+}
+
+.gold {
+  color: var(--gold);
+  text-shadow: 0 0 30px rgba(232, 180, 74, 0.35);
+}
+
+.suffix {
+  color: var(--orange);
+}
+
+.label {
+  margin-top: 10px;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  color: rgba(246, 243, 238, 0.5);
+}
+
+@media (min-width: 768px) {
+  .label { font-size: 11px; letter-spacing: 0.3em; }
+}

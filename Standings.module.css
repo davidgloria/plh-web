@@ -1,0 +1,92 @@
+.section {
+  background: var(--ink);
+  padding-block: 48px;
+}
+
+.tableWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.headRow {
+  display: grid;
+  grid-template-columns: 34px 1fr 60px 60px;
+  gap: 6px;
+  padding: 0 14px 10px;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  color: rgba(246, 243, 238, 0.4);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 34px 1fr 60px 60px;
+  gap: 6px;
+  align-items: center;
+  padding: 12px 14px;
+  background: var(--ink-3);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-left: 4px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.row:hover {
+  border-color: rgba(255, 122, 0, 0.55);
+  background: #191512;
+}
+
+.playoff {
+  border-left-color: var(--orange);
+  background: linear-gradient(90deg, rgba(255, 122, 0, 0.1), var(--ink-3) 55%);
+}
+
+.rank {
+  font-family: var(--font-anton), sans-serif;
+  font-size: 17px;
+  color: rgba(246, 243, 238, 0.5);
+}
+
+.teamCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.teamName {
+  font-family: var(--font-barlow), sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: var(--cream);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.center { text-align: center; font-family: var(--font-plex-mono), monospace; font-size: 12.5px; color: var(--cream); }
+.right { text-align: right; font-family: var(--font-plex-mono), monospace; font-size: 12.5px; }
+.dim { color: rgba(246, 243, 238, 0.6); }
+.hideSm { display: none; }
+
+.legend {
+  margin-top: 16px;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: rgba(246, 243, 238, 0.4);
+  text-align: right;
+}
+
+@media (min-width: 640px) {
+  .headRow, .row { grid-template-columns: 48px 1fr 60px 60px 60px 70px; }
+  .hideSm { display: block; }
+  .teamName { font-size: 17px; }
+}
+
+@media (min-width: 1024px) {
+  .headRow, .row { padding-inline: 22px; }
+}

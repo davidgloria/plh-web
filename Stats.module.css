@@ -1,0 +1,32 @@
+.section {
+  position: relative;
+  background: var(--ink-2);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding-block: 44px;
+}
+
+.cell {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cell:nth-child(odd) {
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cell:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(4, 1fr); padding-block: 90px; }
+  .cell { border-bottom: none; border-right: 1px solid rgba(255, 255, 255, 0.08); }
+  .cell:last-child { border-right: none; }
+}

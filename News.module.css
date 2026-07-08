@@ -1,0 +1,125 @@
+.section {
+  background: var(--ink);
+  padding-block: 48px;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lead {
+  position: relative;
+  display: block;
+  height: 260px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.lead:hover { transform: translateY(-5px); }
+
+.leadArt {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(120% 90% at 20% 10%, rgba(255, 122, 0, 0.25), transparent 60%),
+    linear-gradient(160deg, #1c1c1c, #0c0c0c);
+}
+
+.leadOverlay {
+  position: absolute;
+  left: 20px;
+  right: 30px;
+  bottom: 18px;
+}
+
+.leadTag {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--ink);
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.leadTitle {
+  margin-top: 12px;
+  font-family: var(--font-anton), sans-serif;
+  font-size: 24px;
+  line-height: 1.06;
+  color: var(--cream);
+}
+
+.leadMeta {
+  margin-top: 8px;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: rgba(246, 243, 238, 0.55);
+}
+
+.sideList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sideCard {
+  display: flex;
+  gap: 14px;
+  background: var(--ink-3);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.sideCard:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 122, 0, 0.55);
+}
+
+.sideArt {
+  width: 88px;
+  height: 78px;
+  flex: none;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(150deg, #2a2a2a, #141414);
+}
+
+.sideText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.sideTag {
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  color: var(--orange);
+}
+
+.sideTitle {
+  font-family: var(--font-barlow), sans-serif;
+  font-weight: 700;
+  font-size: 15.5px;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: var(--cream);
+}
+
+@media (min-width: 900px) {
+  .grid { flex-direction: row; gap: 26px; }
+  .lead { flex: 1.6; height: 400px; }
+  .sideList { flex: 1; }
+  .sideCard { flex: 1; }
+  .leadTitle { font-size: 36px; }
+}
